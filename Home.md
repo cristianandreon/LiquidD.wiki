@@ -2,9 +2,9 @@
 
 What is LiquidD ?
 
-LiquidD _( D as Deploy)_ is a sample application of the framework Liquid in order to deploy .war file in remote server
+LiquidD _( D as Deploy)_ is a sample application, based on the java framework Liquid, in order to deploy .war file in your remote server
 
-Work by local application server and database.
+It work by local application server and database like Postgres, MySQL, Oracle, SQLServer
 
 Please be patient ... still work in progress
 
