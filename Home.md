@@ -2,7 +2,7 @@
 
 What is LiquidD ?
 
-Liquid Deploy is a sample application of the framework Liquid in order to deploy .war file in remote server
+LiquidD _( D as Deploy)_ is a sample application of the framework Liquid in order to deploy .war file in remote server
 
 Work by local application server and database.
 
